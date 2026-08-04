@@ -63,6 +63,7 @@ import WhatsAppSettings from '@/components/Settings/WhatsAppSettings.vue'
 import ERPNextSettings from '@/components/Settings/ERPNextSettings.vue'
 import HelpdeskSettings from '@/components/Settings/HelpdeskSettings.vue'
 import LeadSyncSourcePage from '@/components/Settings/LeadSyncing/LeadSyncSourcePage.vue'
+import FacebookAdsPage from '@/components/Settings/FacebookAds/FacebookAdsPage.vue'
 import BrandSettings from '@/components/Settings/BrandSettings.vue'
 import CalendarSettings from '@/components/Settings/CalendarSettings.vue'
 import HomeActions from '@/components/Settings/HomeActions.vue'
@@ -83,6 +84,7 @@ import { Dialog, Avatar } from 'frappe-ui'
 import { ref, markRaw, computed, watch, h } from 'vue'
 import AssignmentRulePage from './AssignmentRules/AssignmentRulePage.vue'
 import ShieldCheck from '~icons/lucide/shield-check'
+import MegaphoneIcon from '~icons/lucide/megaphone'
 import SlaConfig from './Sla/SlaConfig.vue'
 
 const { isManager, isTelephonyAgent, getUser } = usersStore()
@@ -223,6 +225,12 @@ const tabs = computed(() => {
           label: __('Lead syncing'),
           icon: 'refresh-cw',
           component: markRaw(LeadSyncSourcePage),
+          condition: () => isManager(),
+        },
+        {
+          label: __('Facebook Ads'),
+          icon: MegaphoneIcon,
+          component: markRaw(FacebookAdsPage),
           condition: () => isManager(),
         },
       ],
