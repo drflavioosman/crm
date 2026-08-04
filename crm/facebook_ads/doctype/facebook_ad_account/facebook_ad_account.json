@@ -1,0 +1,106 @@
+{
+ "actions": [],
+ "autoname": "field:ad_account_id",
+ "creation": "2026-08-04 00:00:00.000000",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "account_name",
+  "ad_account_id",
+  "business",
+  "account_status",
+  "column_break_main",
+  "currency",
+  "amount_spent",
+  "spend_cap",
+  "balance"
+ ],
+ "fields": [
+  {
+   "fieldname": "account_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Account name"
+  },
+  {
+   "fieldname": "ad_account_id",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Ad account ID",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "fieldname": "business",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Business",
+   "options": "Facebook Business Manager"
+  },
+  {
+   "fieldname": "account_status",
+   "fieldtype": "Data",
+   "label": "Account status",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_main",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "currency",
+   "fieldtype": "Data",
+   "label": "Currency",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amount_spent",
+   "fieldtype": "Data",
+   "label": "Amount spent (minor units)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "spend_cap",
+   "fieldtype": "Data",
+   "label": "Spend cap (minor units)",
+   "read_only": 1
+  },
+  {
+   "fieldname": "balance",
+   "fieldtype": "Data",
+   "label": "Balance (minor units)",
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "in_create": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2026-08-04 00:00:00.000000",
+ "modified_by": "Administrator",
+ "module": "Facebook Ads",
+ "name": "Facebook Ad Account",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "show_title_field_in_link": 1,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "account_name",
+ "track_changes": 1
+}
